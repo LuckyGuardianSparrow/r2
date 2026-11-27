@@ -1,0 +1,69 @@
+{
+  "arquivo_original": "Resident Evil 2 Pc Portable.exe",
+  "tamanho_original": 251101687,
+  "tamanho_fragmento": 26214400,
+  "numero_fragmentos": 10,
+  "fragmentos": [
+    {
+      "numero": 1,
+      "nome": "Resident Evil 2 Pc Portable1.exe",
+      "tamanho": 26214400,
+      "hash": "76968ac70505de98"
+    },
+    {
+      "numero": 2,
+      "nome": "Resident Evil 2 Pc Portable2.exe",
+      "tamanho": 26214400,
+      "hash": "89dfaa6da88469d8"
+    },
+    {
+      "numero": 3,
+      "nome": "Resident Evil 2 Pc Portable3.exe",
+      "tamanho": 26214400,
+      "hash": "33dcdde84a9717df"
+    },
+    {
+      "numero": 4,
+      "nome": "Resident Evil 2 Pc Portable4.exe",
+      "tamanho": 26214400,
+      "hash": "d0e46e0ef27c8197"
+    },
+    {
+      "numero": 5,
+      "nome": "Resident Evil 2 Pc Portable5.exe",
+      "tamanho": 26214400,
+      "hash": "e87af2446dcbefa8"
+    },
+    {
+      "numero": 6,
+      "nome": "Resident Evil 2 Pc Portable6.exe",
+      "tamanho": 26214400,
+      "hash": "4c9bcdb0a5f85001"
+    },
+    {
+      "numero": 7,
+      "nome": "Resident Evil 2 Pc Portable7.exe",
+      "tamanho": 26214400,
+      "hash": "86549f5b7a2cf9cb"
+    },
+    {
+      "numero": 8,
+      "nome": "Resident Evil 2 Pc Portable8.exe",
+      "tamanho": 26214400,
+      "hash": "dc0f8dd084eb4962"
+    },
+    {
+      "numero": 9,
+      "nome": "Resident Evil 2 Pc Portable9.exe",
+      "tamanho": 26214400,
+      "hash": "452a9b5581ff4f89"
+    },
+    {
+      "numero": 10,
+      "nome": "Resident Evil 2 Pc Portable10.exe",
+      "tamanho": 15172087,
+      "hash": "20f33814ff3f3ceb"
+    }
+  ],
+  "hash_original": "0824be1ca626ad83bce016c8723c4c0f758ac9b19ab841a1957531c2b6145791"
+}
